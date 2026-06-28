@@ -1,0 +1,12 @@
+LiteGuard Scan Report
+Date,2026-06-27
+Time,18:37:00
+Scan Type,Quick Scan
+Duration (seconds),0.3332
+Total Files,1
+Clean Files,0
+Suspicious Files,1
+Infected Files,0
+
+File Name,File Path,Size (Bytes),SHA256,Status,Detection Details,Scan Duration (s)
+DBMS Unit 4 Notes.pdf,C:\Users\ms932\Downloads\data\ENTS\DBMS Unit 4 Notes.pdf,462383,8ca1ad018a942775008efb1ad135fcfb1c362ebe27e70cace54a3656682cb917,Suspicious,High Entropy (7.89 > 7.3) (Quarantined),0.3332

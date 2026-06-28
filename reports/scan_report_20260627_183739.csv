@@ -1,0 +1,33 @@
+LiteGuard Scan Report
+Date,2026-06-27
+Time,18:37:39
+Scan Type,Folder Scan
+Duration (seconds),11.092
+Total Files,22
+Clean Files,0
+Suspicious Files,22
+Infected Files,0
+
+File Name,File Path,Size (Bytes),SHA256,Status,Detection Details,Scan Duration (s)
+AsyncParticles-3.4.0-beta.1+1.21.1.jar,C:\Users\ms932\Downloads\mods\AsyncParticles-3.4.0-beta.1+1.21.1.jar,1279192,a5827c73af46e9212f814fd10c230e87b95bbcc254c80a92a1a2e73aa4789085,Suspicious,High Entropy (7.92 > 7.3) (Quarantined),0.6781
+BadOptimizations-2.4.0-1.21.1.jar,C:\Users\ms932\Downloads\mods\BadOptimizations-2.4.0-1.21.1.jar,285984,2274b69aaea0ded707aa4da7c305320c90217083fa8e1b5ff2d06292d0cc388f,Suspicious,High Entropy (7.96 > 7.3) (Quarantined),0.5632
+c2me-fabric-mc1.21.1-0.3.0+alpha.0.362.jar,C:\Users\ms932\Downloads\mods\c2me-fabric-mc1.21.1-0.3.0+alpha.0.362.jar,4701117,e1f47def8294fbbd75270e17cbc1bfcfed295049c7daca3d52dd73af2749b296,Suspicious,High Entropy (8.00 > 7.3) (Quarantined),2.6468
+clientsort-fabric-2.1.4+1.21.1.jar,C:\Users\ms932\Downloads\mods\clientsort-fabric-2.1.4+1.21.1.jar,328472,4a8f1f5fbf8cb38ab6cb4b1086bc48474a3ca6540a499f6a0431a9c7ec1f7ae9,Suspicious,High Entropy (7.82 > 7.3) (Quarantined),0.605
+cloth-config-15.0.140-fabric.jar,C:\Users\ms932\Downloads\mods\cloth-config-15.0.140-fabric.jar,1157166,33894e95da3af59014b39d126586d5241e07ea39f8618763e30dab637405f95f,Suspicious,Suspicious Strings: base64; High Entropy (7.87 > 7.3) (Quarantined),1.0423
+dynamic-fps-3.9.5+minecraft-1.21.0-fabric.jar,C:\Users\ms932\Downloads\mods\dynamic-fps-3.9.5+minecraft-1.21.0-fabric.jar,191151,aa588e1c30378d5f39ff525f6dd1b9862f1a9189ea8f92e7b93bd4c2e0e339e7,Suspicious,High Entropy (7.82 > 7.3) (Quarantined),0.8571
+entityculling-fabric-1.9.3-mc1.21.1.jar,C:\Users\ms932\Downloads\mods\entityculling-fabric-1.9.3-mc1.21.1.jar,470161,5023591009bb7c83f5c55f9da82097f01e9e5251fa3fee5c89fdac7b4876df10,Suspicious,High Entropy (7.99 > 7.3) (Quarantined),1.4325
+fabric-api-0.116.7+1.21.1.jar,C:\Users\ms932\Downloads\mods\fabric-api-0.116.7+1.21.1.jar,2424884,08018cc48c97415a38016a00dbd5a2c7a460ba6b7a051690a8cb3dbb5e8482a4,Suspicious,High Entropy (8.00 > 7.3) (Quarantined),2.4964
+fasterrandom-5.1.0.jar,C:\Users\ms932\Downloads\mods\fasterrandom-5.1.0.jar,20697,40b326e9c98610b54be67751e618193e671cc907240d94a57085259b10cedf08,Suspicious,High Entropy (7.68 > 7.3) (Quarantined),1.0752
+ferritecore-7.0.2-hotfix-fabric.jar,C:\Users\ms932\Downloads\mods\ferritecore-7.0.2-hotfix-fabric.jar,120709,e3fae8e321474a35e94f9bb09eafd0440ce0fe98f4aebbc067e392889700a4fa,Suspicious,High Entropy (7.81 > 7.3) (Quarantined),0.6272
+lithium-fabric-0.15.1+mc1.21.1.jar,C:\Users\ms932\Downloads\mods\lithium-fabric-0.15.1+mc1.21.1.jar,772848,aaa15b94d06486547a36c9c7cb4de0a4ab75dc40e0d9efc33f589251ca8260e0,Suspicious,High Entropy (7.67 > 7.3) (Quarantined),1.2466
+modernfix-fabric-5.25.1+mc1.21.1.jar,C:\Users\ms932\Downloads\mods\modernfix-fabric-5.25.1+mc1.21.1.jar,471258,3ce5a9ce75066961b7fa5382692bb1387cc3536cc984b064ab7d70b97f3c674c,Suspicious,High Entropy (7.83 > 7.3) (Quarantined),0.9428
+modmenu-11.0.3.jar,C:\Users\ms932\Downloads\mods\modmenu-11.0.3.jar,973066,a45a12807a29f0e5b23b87cd380fd6fe8589ffe4a665cadce234168a4dabe428,Suspicious,High Entropy (7.97 > 7.3) (Quarantined),1.5405
+moreculling-fabric-1.21.1-1.0.6.jar,C:\Users\ms932\Downloads\mods\moreculling-fabric-1.21.1-1.0.6.jar,345544,b7cf4b2d005682b2e1999c0a6fae868b1ddf941aa08efb0ef79baa71acf8bb3a,Suspicious,High Entropy (7.91 > 7.3) (Quarantined),0.7736
+MouseTweaks-fabric-mc1.21-2.26.jar,C:\Users\ms932\Downloads\mods\MouseTweaks-fabric-mc1.21-2.26.jar,75984,3e9fa4800fafef616fbf1545d62f5898f55c83fbd4126ce2b48b5e0077243fc0,Suspicious,High Entropy (7.94 > 7.3) (Quarantined),0.5043
+NoChatReports-FABRIC-1.21.1-v2.9.1.jar,C:\Users\ms932\Downloads\mods\NoChatReports-FABRIC-1.21.1-v2.9.1.jar,309410,413c3952cbbf641b492bb2e47763ed7e48d1d72db0863d9d2274a74ce5269849,Suspicious,High Entropy (7.87 > 7.3) (Quarantined),0.5208
+noisium-fabric-2.3.0+mc1.21-1.21.1.jar,C:\Users\ms932\Downloads\mods\noisium-fabric-2.3.0+mc1.21-1.21.1.jar,216183,c32c163861e936b7786995ebe1209eb7a4c6e7bb493e7cc75747ddac3340cf85,Suspicious,High Entropy (7.99 > 7.3) (Quarantined),0.3219
+ScalableLux-0.1.0.1+fabric.d0d58ab-all.jar,C:\Users\ms932\Downloads\mods\ScalableLux-0.1.0.1+fabric.d0d58ab-all.jar,177266,f32ed8d825c7af90b14ab9f7bbe1293818bcf411fea104ae20d18ecde30f8387,Suspicious,High Entropy (7.89 > 7.3) (Quarantined),0.3417
+threadtweak-fabric-0.1.5+mc1.21.1.jar,C:\Users\ms932\Downloads\mods\threadtweak-fabric-0.1.5+mc1.21.1.jar,144270,d5c0b0f5014b2ab729b820ad17acab7ce7f51b6dd72a5655839b31f6a2394682,Suspicious,High Entropy (7.98 > 7.3) (Quarantined),0.4903
+vmp-fabric-mc1.21.1-0.2.0+beta.7.172-all.jar,C:\Users\ms932\Downloads\mods\vmp-fabric-mc1.21.1-0.2.0+beta.7.172-all.jar,433667,97a35a4388b1e7cd5325983b1e3f5f72fe7460367ef5755ae9fc9785c2930803,Suspicious,High Entropy (7.94 > 7.3) (Quarantined),0.3973
+VulkanMod_1.21.1-0.5.5.jar,C:\Users\ms932\Downloads\mods\VulkanMod_1.21.1-0.5.5.jar,19819190,7e1eb13878ee67bec35a6672b5ff5e28c93ee7c8d330f8e654ec4c61bcae7618,Suspicious,High Entropy (8.00 > 7.3) (Quarantined),6.3905
+zume-1.2.0.jar,C:\Users\ms932\Downloads\mods\zume-1.2.0.jar,99231,5cb06bc01865f94778f9c2d37c5273e079bc45f94f54f532258bba22360484b1,Suspicious,High Entropy (7.90 > 7.3) (Quarantined),0.164

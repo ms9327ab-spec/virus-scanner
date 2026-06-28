@@ -1,0 +1,6 @@
+{
+    "theme": "Dark",
+    "scan_threads": 4,
+    "auto_save_reports": true,
+    "database_path": "database/liteguard.db"
+}

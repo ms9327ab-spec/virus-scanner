@@ -1,0 +1,52 @@
+[2026-06-27 17:20:36,683] [INFO] File quarantined: C:\Users\ms932\OneDrive\Desktop\VirusScanner\test_temp\test_threat.exe
+[2026-06-27 17:21:32,473] [INFO] File quarantined: C:\Users\ms932\OneDrive\Desktop\VirusScanner\test_temp\test_threat.exe
+[2026-06-27 17:21:48,055] [INFO] File quarantined: C:\Users\ms932\OneDrive\Desktop\VirusScanner\test_temp\test_threat.exe
+[2026-06-27 17:29:55,540] [INFO] File quarantined: C:/Users/ms932/OneDrive/Desktop/ENTS/DBMS Unit 4 Notes.pdf
+[2026-06-27 18:37:00,779] [INFO] File quarantined: C:/Users/ms932/Downloads/data/ENTS/DBMS Unit 4 Notes.pdf
+[2026-06-27 18:37:26,753] [INFO] Scan Started. Target Folder: C:/Users/ms932/Downloads/mods
+[2026-06-27 18:37:27,311] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\BadOptimizations-2.4.0-1.21.1.jar
+[2026-06-27 18:37:27,359] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\AsyncParticles-3.4.0-beta.1+1.21.1.jar
+[2026-06-27 18:37:27,482] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\clientsort-fabric-2.1.4+1.21.1.jar
+[2026-06-27 18:37:28,264] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\dynamic-fps-3.9.5+minecraft-1.21.0-fabric.jar
+[2026-06-27 18:37:28,368] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\cloth-config-15.0.140-fabric.jar
+[2026-06-27 18:37:28,904] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\entityculling-fabric-1.9.3-mc1.21.1.jar
+[2026-06-27 18:37:29,414] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\fasterrandom-5.1.0.jar
+[2026-06-27 18:37:29,446] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\c2me-fabric-mc1.21.1-0.3.0+alpha.0.362.jar
+[2026-06-27 18:37:29,541] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\ferritecore-7.0.2-hotfix-fabric.jar
+[2026-06-27 18:37:30,375] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\modernfix-fabric-5.25.1+mc1.21.1.jar
+[2026-06-27 18:37:30,650] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\lithium-fabric-0.15.1+mc1.21.1.jar
+[2026-06-27 18:37:30,775] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\fabric-api-0.116.7+1.21.1.jar
+[2026-06-27 18:37:31,114] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\modmenu-11.0.3.jar
+[2026-06-27 18:37:31,135] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\moreculling-fabric-1.21.1-1.0.6.jar
+[2026-06-27 18:37:31,170] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\MouseTweaks-fabric-mc1.21-2.26.jar
+[2026-06-27 18:37:31,243] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\NoChatReports-FABRIC-1.21.1-v2.9.1.jar
+[2026-06-27 18:37:31,288] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\noisium-fabric-2.3.0+mc1.21-1.21.1.jar
+[2026-06-27 18:37:31,418] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\ScalableLux-0.1.0.1+fabric.d0d58ab-all.jar
+[2026-06-27 18:37:31,496] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\threadtweak-fabric-0.1.5+mc1.21.1.jar
+[2026-06-27 18:37:31,604] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\vmp-fabric-mc1.21.1-0.2.0+beta.7.172-all.jar
+[2026-06-27 18:37:31,665] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\zume-1.2.0.jar
+[2026-06-27 18:37:37,843] [INFO] File quarantined: C:/Users/ms932/Downloads/mods\VulkanMod_1.21.1-0.5.5.jar
+[2026-06-27 18:37:37,868] [INFO] Scan COMPLETED. History ID: 3. Duration: 11.092s. Scanned: 22. Clean: 0. Suspicious: 22. Infected: 0.
+[2026-06-27 18:37:37,879] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\AsyncParticles-3.4.0-beta.1+1.21.1.jar. SHA256: a5827c73af46e9212f814fd10c230e87b95bbcc254c80a92a1a2e73aa4789085. Detail: High Entropy (7.92 > 7.3) (Quarantined)
+[2026-06-27 18:37:37,883] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\BadOptimizations-2.4.0-1.21.1.jar. SHA256: 2274b69aaea0ded707aa4da7c305320c90217083fa8e1b5ff2d06292d0cc388f. Detail: High Entropy (7.96 > 7.3) (Quarantined)
+[2026-06-27 18:37:37,884] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\c2me-fabric-mc1.21.1-0.3.0+alpha.0.362.jar. SHA256: e1f47def8294fbbd75270e17cbc1bfcfed295049c7daca3d52dd73af2749b296. Detail: High Entropy (8.00 > 7.3) (Quarantined)
+[2026-06-27 18:37:37,885] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\clientsort-fabric-2.1.4+1.21.1.jar. SHA256: 4a8f1f5fbf8cb38ab6cb4b1086bc48474a3ca6540a499f6a0431a9c7ec1f7ae9. Detail: High Entropy (7.82 > 7.3) (Quarantined)
+[2026-06-27 18:37:37,886] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\cloth-config-15.0.140-fabric.jar. SHA256: 33894e95da3af59014b39d126586d5241e07ea39f8618763e30dab637405f95f. Detail: Suspicious Strings: base64; High Entropy (7.87 > 7.3) (Quarantined)
+[2026-06-27 18:37:37,888] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\dynamic-fps-3.9.5+minecraft-1.21.0-fabric.jar. SHA256: aa588e1c30378d5f39ff525f6dd1b9862f1a9189ea8f92e7b93bd4c2e0e339e7. Detail: High Entropy (7.82 > 7.3) (Quarantined)
+[2026-06-27 18:37:37,889] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\entityculling-fabric-1.9.3-mc1.21.1.jar. SHA256: 5023591009bb7c83f5c55f9da82097f01e9e5251fa3fee5c89fdac7b4876df10. Detail: High Entropy (7.99 > 7.3) (Quarantined)
+[2026-06-27 18:37:37,892] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\fabric-api-0.116.7+1.21.1.jar. SHA256: 08018cc48c97415a38016a00dbd5a2c7a460ba6b7a051690a8cb3dbb5e8482a4. Detail: High Entropy (8.00 > 7.3) (Quarantined)
+[2026-06-27 18:37:37,895] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\fasterrandom-5.1.0.jar. SHA256: 40b326e9c98610b54be67751e618193e671cc907240d94a57085259b10cedf08. Detail: High Entropy (7.68 > 7.3) (Quarantined)
+[2026-06-27 18:37:37,896] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\ferritecore-7.0.2-hotfix-fabric.jar. SHA256: e3fae8e321474a35e94f9bb09eafd0440ce0fe98f4aebbc067e392889700a4fa. Detail: High Entropy (7.81 > 7.3) (Quarantined)
+[2026-06-27 18:37:37,901] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\lithium-fabric-0.15.1+mc1.21.1.jar. SHA256: aaa15b94d06486547a36c9c7cb4de0a4ab75dc40e0d9efc33f589251ca8260e0. Detail: High Entropy (7.67 > 7.3) (Quarantined)
+[2026-06-27 18:37:37,907] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\modernfix-fabric-5.25.1+mc1.21.1.jar. SHA256: 3ce5a9ce75066961b7fa5382692bb1387cc3536cc984b064ab7d70b97f3c674c. Detail: High Entropy (7.83 > 7.3) (Quarantined)
+[2026-06-27 18:37:37,910] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\modmenu-11.0.3.jar. SHA256: a45a12807a29f0e5b23b87cd380fd6fe8589ffe4a665cadce234168a4dabe428. Detail: High Entropy (7.97 > 7.3) (Quarantined)
+[2026-06-27 18:37:37,919] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\moreculling-fabric-1.21.1-1.0.6.jar. SHA256: b7cf4b2d005682b2e1999c0a6fae868b1ddf941aa08efb0ef79baa71acf8bb3a. Detail: High Entropy (7.91 > 7.3) (Quarantined)
+[2026-06-27 18:37:37,920] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\MouseTweaks-fabric-mc1.21-2.26.jar. SHA256: 3e9fa4800fafef616fbf1545d62f5898f55c83fbd4126ce2b48b5e0077243fc0. Detail: High Entropy (7.94 > 7.3) (Quarantined)
+[2026-06-27 18:37:37,922] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\NoChatReports-FABRIC-1.21.1-v2.9.1.jar. SHA256: 413c3952cbbf641b492bb2e47763ed7e48d1d72db0863d9d2274a74ce5269849. Detail: High Entropy (7.87 > 7.3) (Quarantined)
+[2026-06-27 18:37:37,924] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\noisium-fabric-2.3.0+mc1.21-1.21.1.jar. SHA256: c32c163861e936b7786995ebe1209eb7a4c6e7bb493e7cc75747ddac3340cf85. Detail: High Entropy (7.99 > 7.3) (Quarantined)
+[2026-06-27 18:37:37,926] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\ScalableLux-0.1.0.1+fabric.d0d58ab-all.jar. SHA256: f32ed8d825c7af90b14ab9f7bbe1293818bcf411fea104ae20d18ecde30f8387. Detail: High Entropy (7.89 > 7.3) (Quarantined)
+[2026-06-27 18:37:37,932] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\threadtweak-fabric-0.1.5+mc1.21.1.jar. SHA256: d5c0b0f5014b2ab729b820ad17acab7ce7f51b6dd72a5655839b31f6a2394682. Detail: High Entropy (7.98 > 7.3) (Quarantined)
+[2026-06-27 18:37:37,937] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\vmp-fabric-mc1.21.1-0.2.0+beta.7.172-all.jar. SHA256: 97a35a4388b1e7cd5325983b1e3f5f72fe7460367ef5755ae9fc9785c2930803. Detail: High Entropy (7.94 > 7.3) (Quarantined)
+[2026-06-27 18:37:37,945] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\VulkanMod_1.21.1-0.5.5.jar. SHA256: 7e1eb13878ee67bec35a6672b5ff5e28c93ee7c8d330f8e654ec4c61bcae7618. Detail: High Entropy (8.00 > 7.3) (Quarantined)
+[2026-06-27 18:37:37,947] [WARNING] Threat Found - Status: Suspicious. File: C:\Users\ms932\Downloads\mods\zume-1.2.0.jar. SHA256: 5cb06bc01865f94778f9c2d37c5273e079bc45f94f54f532258bba22360484b1. Detail: High Entropy (7.90 > 7.3) (Quarantined)
+[2026-06-28 01:18:28,448] [INFO] File quarantined: C:/Users/ms932/Downloads/snapsave-app_3733585540969963879 (1).mp4

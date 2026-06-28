@@ -1,0 +1,12 @@
+LiteGuard Scan Report
+Date,2026-06-28
+Time,01:18:28
+Scan Type,Quick Scan
+Duration (seconds),1.1982
+Total Files,1
+Clean Files,0
+Suspicious Files,1
+Infected Files,0
+
+File Name,File Path,Size (Bytes),SHA256,Status,Detection Details,Scan Duration (s)
+snapsave-app_3733585540969963879 (1).mp4,C:\Users\ms932\Downloads\snapsave-app_3733585540969963879 (1).mp4,2998692,9076bf5dce8de3e38f1ac2ce73201308113d052f37f4c6339261e496e1d91dc4,Suspicious,High Entropy (8.00 > 7.3) (Quarantined),1.1982

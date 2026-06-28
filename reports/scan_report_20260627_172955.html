@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LiteGuard Scan Report</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-color: #f8fafc;
+            --text-muted: #94a3b8;
+            --primary: #3b82f6;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+            --border-color: #334155;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            padding: 40px 20px;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            margin-bottom: 40px;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            font-weight: 700;
+            letter-spacing: -0.05em;
+        }
+        
+        .meta-info {
+            text-align: right;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+        
+        /* Stats Dashboard Grid */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+        
+        .card-val {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+        
+        .card-label {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        
+        .total-scanned { border-left: 4px solid var(--primary); }
+        .clean { border-left: 4px solid var(--success); color: var(--success); }
+        .suspicious { border-left: 4px solid var(--warning); color: var(--warning); }
+        .infected { border-left: 4px solid var(--danger); color: var(--danger); }
+        .duration { border-left: 4px solid var(--text-muted); }
+        
+        /* Results Table Section */
+        .results-section {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+        
+        .results-title {
+            padding: 20px;
+            font-size: 1.25rem;
+            font-weight: bold;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .table-responsive {
+            overflow-x: auto;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 0.95rem;
+        }
+        
+        th {
+            background-color: rgba(255, 255, 255, 0.02);
+            color: var(--text-muted);
+            font-weight: 600;
+            padding: 14px 20px;
+            border-bottom: 1px solid var(--border-color);
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 0.05em;
+        }
+        
+        td {
+            padding: 14px 20px;
+            border-bottom: 1px solid var(--border-color);
+            vertical-align: middle;
+            word-break: break-all;
+        }
+        
+        tr:hover {
+            background-color: rgba(255, 255, 255, 0.01);
+        }
+        
+        code {
+            background-color: rgba(0, 0, 0, 0.2);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: monospace;
+            font-size: 0.85rem;
+            color: #f472b6;
+        }
+        
+        .badge {
+            display: inline-block;
+            padding: 4px 8px;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        
+        .status-clean {
+            background-color: rgba(16, 185, 129, 0.1);
+            color: var(--success);
+            border: 1px solid rgba(16, 185, 129, 0.2);
+        }
+        
+        .status-suspicious {
+            background-color: rgba(245, 158, 11, 0.1);
+            color: var(--warning);
+            border: 1px solid rgba(245, 158, 11, 0.2);
+        }
+        
+        .status-infected {
+            background-color: rgba(239, 68, 68, 0.1);
+            color: var(--danger);
+            border: 1px solid rgba(239, 68, 68, 0.2);
+        }
+        
+        .text-muted {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+        
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border-color);
+            padding-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div>
+                <h1>LiteGuard</h1>
+                <p style="color: var(--text-muted);">Virus File Scanner — Scan Report</p>
+            </div>
+            <div class="meta-info">
+                <p>Date: 2026-06-27</p>
+                <p>Time: 17:29:55</p>
+                <p>Scan Type: Quick Scan</p>
+            </div>
+        </header>
+        
+        <!-- Summary Dashboard -->
+        <section class="stats-grid">
+            <div class="card total-scanned">
+                <p class="card-label">Files Scanned</p>
+                <p class="card-val">1</p>
+            </div>
+            <div class="card clean">
+                <p class="card-label">Clean</p>
+                <p class="card-val">0</p>
+            </div>
+            <div class="card suspicious">
+                <p class="card-label">Suspicious</p>
+                <p class="card-val">1</p>
+            </div>
+            <div class="card infected">
+                <p class="card-label">Infected</p>
+                <p class="card-val">0</p>
+            </div>
+            <div class="card duration">
+                <p class="card-label">Duration</p>
+                <p class="card-val">0.17s</p>
+            </div>
+        </section>
+        
+        <!-- Results Table -->
+        <section class="results-section">
+            <div class="results-title">
+                <span>Scan Details</span>
+                <span class="text-muted" style="font-size: 0.9rem; font-weight: normal;">
+                    Average Scan Speed: 5.93 files/sec
+                </span>
+            </div>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>File Name</th>
+                            <th>Path</th>
+                            <th>Size</th>
+                            <th>SHA256 Hash</th>
+                            <th>Status</th>
+                            <th>Detection Reason</th>
+                            <th>Scan Time</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+            <tr>
+                <td><strong>DBMS Unit 4 Notes.pdf</strong></td>
+                <td class="text-muted">C:\Users\ms932\OneDrive\Desktop\ENTS\DBMS Unit 4 Notes.pdf</td>
+                <td>462,383 B</td>
+                <td><code>8ca1ad018a942775008efb1ad135fcfb1c362ebe27e70cace54a3656682cb917</code></td>
+                <td><span class="badge status-suspicious">Suspicious</span></td>
+                <td>High Entropy (7.89 > 7.3) (Quarantined)</td>
+                <td>0.1687s</td>
+            </tr>
+            
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        
+        <footer>
+            <p>LiteGuard Educational Desktop Virus Scanner. Offline signature and simple heuristic scanner only.</p>
+        </footer>
+    </div>
+</body>
+</html>
